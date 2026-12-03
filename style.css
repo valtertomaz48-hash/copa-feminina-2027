@@ -1,0 +1,73 @@
+:root {
+    --cor-primaria: #006437;
+    --cor-secundaria: #ffcc00;
+    --cor-fundo: #f5f5f5;
+    --cor-texto: #222222;
+    --cor-branco: #ffffff;
+    --fonte-principal: Arial, sans-serif;
+}
+
+/* Corpo da página */
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    font-family: var(--fonte-principal);
+}
+
+/* Cabeçalho */
+header {
+    background-color: var(--cor-primaria);
+    color: var(--cor-branco);
+    text-align: center;
+}
+
+header h1 {
+    font-size: 32px;
+}
+
+/* Menu de navegação */
+nav {
+    background-color: var(--cor-primaria);
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav a {
+    color: var(--cor-branco);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: var(--cor-secundaria);
+}
+
+/* Conteúdo principal */
+main {
+    background-color: var(--cor-fundo);
+}
+
+section {
+    background-color: var(--cor-branco);
+}
+
+h2 {
+    color: var(--cor-primaria);
+}
+
+h3 {
+    color: var(--cor-primaria);
+}
+
+p {
+    line-height: 1.6;
+}
+
+/* Rodapé */
+footer {
+    background-color: var(--cor-primaria);
+    color: var(--cor-branco);
+    text-align: center;
+}
