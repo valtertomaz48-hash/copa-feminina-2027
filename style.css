@@ -139,6 +139,105 @@ article {
     margin-bottom: 8px;
 }
 
+/* Tabela de jogos */
+
+.tabela-responsiva {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+}
+
+caption {
+    font-weight: bold;
+    color: var(--verde);
+    padding: 12px;
+}
+
+th,
+td {
+    padding: 12px;
+    border: 1px solid #dddddd;
+    text-align: center;
+}
+
+th {
+    background-color: var(--verde);
+    color: var(--branco);
+}
+
+tbody tr:nth-child(even) {
+    background-color: var(--fundo);
+}
+
+/* Formulário de palpites */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+form label {
+    font-weight: bold;
+    display: block;
+}
+
+form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #777777;
+    border-radius: 6px;
+    font-family: var(--fonte);
+    font-size: 16px;
+}
+
+form fieldset {
+    min-width: 0;
+    margin: 8px 0;
+    padding: 16px;
+    border: 1px solid #777777;
+    border-radius: 8px;
+    background-color: var(--fundo);
+}
+
+form legend {
+    color: var(--verde);
+    font-weight: bold;
+    padding: 0 8px;
+}
+
+.placar {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+}
+
+form button {
+    background-color: var(--verde);
+    color: var(--branco);
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #044329;
+}
+
+form input:focus,
+form button:focus-visible {
+    outline: 3px solid var(--verde);
+    outline-offset: 3px;
+}
+
 /* Rodapé */
 
 footer {
@@ -152,7 +251,7 @@ footer p {
     margin: 8px 0;
 }
 
-/* Responsividade para tablets */
+/* Tablets */
 
 @media (min-width: 768px) {
     nav ul {
@@ -168,9 +267,13 @@ footer p {
     .grade-selecoes {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
+
+    .placar {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
 }
 
-/* Responsividade para computadores */
+/* Computadores */
 
 @media (min-width: 1024px) {
     .grade-sedes {

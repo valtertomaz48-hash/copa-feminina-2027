@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -26,46 +27,116 @@
             <h2>Calendário de jogos</h2>
             <p>Acompanhe as partidas da Copa do Mundo Feminina 2027.</p>
 
-            <table>
-                <caption>Jogos da Seleção Brasileira</caption>
+            <div class="tabela-responsiva">
+                <table>
+                    <caption>Jogos da Seleção Brasileira</caption>
 
-                <thead>
-                    <tr>
-                        <th scope="col">Data</th>
-                        <th scope="col">Partida</th>
-                        <th scope="col">Horário</th>
-                        <th scope="col">Local</th>
-                    </tr>
-                </thead>
+                    <thead>
+                        <tr>
+                            <th scope="col">Data</th>
+                            <th scope="col">Partida</th>
+                            <th scope="col">Horário</th>
+                            <th scope="col">Local</th>
+                        </tr>
+                    </thead>
 
-                <tbody>
-                    <tr>
-                        <td>A definir</td>
-                        <td>Brasil x A definir</td>
-                        <td>A definir</td>
-                        <td>A definir</td>
-                    </tr>
+                    <tbody>
+                        <tr>
+                            <td>A definir</td>
+                            <td>Brasil x A definir</td>
+                            <td>A definir</td>
+                            <td>A definir</td>
+                        </tr>
 
-                    <tr>
-                        <td>A definir</td>
-                        <td>Brasil x A definir</td>
-                        <td>A definir</td>
-                        <td>A definir</td>
-                    </tr>
+                        <tr>
+                            <td>A definir</td>
+                            <td>Brasil x A definir</td>
+                            <td>A definir</td>
+                            <td>A definir</td>
+                        </tr>
 
-                    <tr>
-                        <td>A definir</td>
-                        <td>Brasil x A definir</td>
-                        <td>A definir</td>
-                        <td>A definir</td>
-                    </tr>
-                </tbody>
-            </table>
+                        <tr>
+                            <td>A definir</td>
+                            <td>Brasil x A definir</td>
+                            <td>A definir</td>
+                            <td>A definir</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
         </section>
 
         <section>
             <h2>Palpites</h2>
-            <p>Em breve, você poderá registrar seus palpites para os jogos.</p>
+            <p>Registre seus palpites para os três jogos do Brasil.</p>
+
+            <form id="form-palpites" method="post">
+
+                <label for="nome">Nome *</label>
+                <input type="text" id="nome" name="nome"
+                       placeholder="Digite seu nome" required>
+
+                <label for="email">E-mail *</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Digite seu e-mail" required>
+
+                <fieldset>
+                    <legend>Jogo 1 - Brasil x A definir</legend>
+
+                    <div class="placar">
+                        <div>
+                            <label for="brasil1">Gols do Brasil</label>
+                            <input type="number" id="brasil1"
+                                   name="brasil1" min="0" required>
+                        </div>
+
+                        <div>
+                            <label for="adversaria1">Gols da adversária</label>
+                            <input type="number" id="adversaria1"
+                                   name="adversaria1" min="0" required>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Jogo 2 - Brasil x A definir</legend>
+
+                    <div class="placar">
+                        <div>
+                            <label for="brasil2">Gols do Brasil</label>
+                            <input type="number" id="brasil2"
+                                   name="brasil2" min="0" required>
+                        </div>
+
+                        <div>
+                            <label for="adversaria2">Gols da adversária</label>
+                            <input type="number" id="adversaria2"
+                                   name="adversaria2" min="0" required>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Jogo 3 - Brasil x A definir</legend>
+
+                    <div class="placar">
+                        <div>
+                            <label for="brasil3">Gols do Brasil</label>
+                            <input type="number" id="brasil3"
+                                   name="brasil3" min="0" required>
+                        </div>
+
+                        <div>
+                            <label for="adversaria3">Gols da adversária</label>
+                            <input type="number" id="adversaria3"
+                                   name="adversaria3" min="0" required>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <button type="submit">Enviar palpite</button>
+
+            </form>
         </section>
     </main>
 
