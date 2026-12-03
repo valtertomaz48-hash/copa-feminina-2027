@@ -82,6 +82,8 @@ article {
     border-radius: 8px;
 }
 
+/* Grade das cidades-sede */
+
 .grade-sedes {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
@@ -105,6 +107,40 @@ article {
     margin-bottom: 0;
 }
 
+/* Grade das seleções */
+
+.grade-selecoes {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.grade-selecoes article {
+    background-color: var(--fundo);
+    border-top: 4px solid var(--verde);
+    text-align: center;
+    margin: 0;
+    overflow-wrap: break-word;
+}
+
+.grade-selecoes img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
+.grade-selecoes h3 {
+    color: var(--verde);
+    margin: 12px 0;
+}
+
+.grade-selecoes p {
+    margin-bottom: 8px;
+}
+
+/* Rodapé */
+
 footer {
     background-color: var(--verde);
     color: var(--branco);
@@ -116,6 +152,8 @@ footer p {
     margin: 8px 0;
 }
 
+/* Responsividade para tablets */
+
 @media (min-width: 768px) {
     nav ul {
         flex-direction: row;
@@ -126,10 +164,20 @@ footer p {
     .grade-sedes {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
+
+    .grade-selecoes {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
 }
+
+/* Responsividade para computadores */
 
 @media (min-width: 1024px) {
     .grade-sedes {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .grade-selecoes {
         grid-template-columns: repeat(4, minmax(0, 1fr));
     }
 }
