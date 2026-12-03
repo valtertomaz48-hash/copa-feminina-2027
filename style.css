@@ -1,3 +1,4 @@
+
 :root {
     --verde: #065c36;
     --amarelo: #ffcc00;
@@ -81,6 +82,29 @@ article {
     border-radius: 8px;
 }
 
+.grade-sedes {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.grade-sedes article {
+    background-color: var(--fundo);
+    border-top: 4px solid var(--verde);
+    margin: 0;
+    overflow-wrap: break-word;
+}
+
+.grade-sedes h3 {
+    color: var(--verde);
+    margin-top: 0;
+}
+
+.grade-sedes p {
+    margin-bottom: 0;
+}
+
 footer {
     background-color: var(--verde);
     color: var(--branco);
@@ -92,11 +116,20 @@ footer p {
     margin: 8px 0;
 }
 
-/* Menu responsivo para telas maiores */
 @media (min-width: 768px) {
     nav ul {
         flex-direction: row;
         justify-content: center;
         gap: 32px;
+    }
+
+    .grade-sedes {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 1024px) {
+    .grade-sedes {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
     }
 }
