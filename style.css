@@ -35,10 +35,14 @@ nav ul {
     list-style: none;
     padding: 0;
     margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
 }
 
 nav li {
-    margin: 8px 0;
+    margin: 0;
 }
 
 nav a {
@@ -86,4 +90,13 @@ footer {
 
 footer p {
     margin: 8px 0;
+}
+
+/* Menu responsivo para telas maiores */
+@media (min-width: 768px) {
+    nav ul {
+        flex-direction: row;
+        justify-content: center;
+        gap: 32px;
+    }
 }
