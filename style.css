@@ -1,73 +1,89 @@
 :root {
-    --cor-primaria: #006437;
-    --cor-secundaria: #ffcc00;
-    --cor-fundo: #f5f5f5;
-    --cor-texto: #222222;
-    --cor-branco: #ffffff;
-    --fonte-principal: Arial, sans-serif;
+    --verde: #065c36;
+    --amarelo: #ffcc00;
+    --branco: #ffffff;
+    --fundo: #f4f4f4;
+    --texto: #222222;
+    --fonte: Arial, Helvetica, sans-serif;
 }
 
-/* Corpo da página */
+* {
+    box-sizing: border-box;
+}
+
 body {
-    background-color: var(--cor-fundo);
-    color: var(--cor-texto);
-    font-family: var(--fonte-principal);
+    margin: 0;
+    padding: 0;
+    font-family: var(--fonte);
+    background-color: var(--fundo);
+    color: var(--texto);
+    line-height: 1.6;
 }
 
-/* Cabeçalho */
 header {
-    background-color: var(--cor-primaria);
-    color: var(--cor-branco);
+    background-color: var(--verde);
+    color: var(--branco);
     text-align: center;
+    padding: 24px;
 }
 
 header h1 {
-    font-size: 32px;
-}
-
-/* Menu de navegação */
-nav {
-    background-color: var(--cor-primaria);
+    margin: 0 0 16px;
 }
 
 nav ul {
     list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav li {
+    margin: 8px 0;
 }
 
 nav a {
-    color: var(--cor-branco);
+    color: var(--branco);
     text-decoration: none;
     font-weight: bold;
 }
 
-nav a:hover {
-    color: var(--cor-secundaria);
-}
-
-/* Conteúdo principal */
 main {
-    background-color: var(--cor-fundo);
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 24px;
 }
 
 section {
-    background-color: var(--cor-branco);
+    background-color: var(--branco);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
 }
 
 h2 {
-    color: var(--cor-primaria);
-}
-
-h3 {
-    color: var(--cor-primaria);
+    color: var(--verde);
+    margin-top: 0;
+    margin-bottom: 16px;
 }
 
 p {
-    line-height: 1.6;
+    margin: 0 0 12px;
 }
 
-/* Rodapé */
+article {
+    padding: 16px;
+    margin-bottom: 16px;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+}
+
 footer {
-    background-color: var(--cor-primaria);
-    color: var(--cor-branco);
+    background-color: var(--verde);
+    color: var(--branco);
     text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 8px 0;
 }
