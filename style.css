@@ -347,3 +347,49 @@ footer p {
         font-size: 18px;
     }
 }
+
+
+/* Filtro por confederação */
+
+.filtros {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.filtros button {
+    background-color: var(--branco);
+    color: var(--verde);
+    border: 2px solid var(--verde);
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-family: var(--fonte);
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.filtros button:hover {
+    background-color: var(--fundo);
+}
+
+.filtros button[aria-pressed="true"] {
+    background-color: var(--verde);
+    color: var(--branco);
+}
+
+.filtros button:focus-visible {
+    outline: 3px solid var(--verde);
+    outline-offset: 3px;
+}
+
+.filtros button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#mensagem-selecoes {
+    font-weight: bold;
+    margin-top: 16px;
+}
