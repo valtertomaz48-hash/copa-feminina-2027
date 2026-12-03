@@ -289,3 +289,61 @@ footer p {
         outline-offset: 5px;
         border-radius: 3px;
 }
+/* Contagem regressiva */
+
+.contagem-regressiva {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    margin-top: 24px;
+}
+
+.contagem-regressiva[hidden] {
+    display: none;
+}
+
+.tempo {
+    background-color: var(--verde);
+    color: var(--branco);
+    text-align: center;
+    padding: 12px 4px;
+    border-radius: 8px;
+    border-bottom: 4px solid var(--amarelo);
+}
+
+.tempo span {
+    display: block;
+    font-size: 28px;
+    font-weight: bold;
+    font-variant-numeric: tabular-nums;
+}
+
+.tempo p {
+    margin: 4px 0 0;
+    font-size: 14px;
+}
+
+#mensagem-copa {
+    color: var(--verde);
+    font-weight: bold;
+    text-align: center;
+    margin-top: 20px;
+}
+
+@media (min-width: 768px) {
+    .contagem-regressiva {
+        gap: 20px;
+    }
+
+    .tempo {
+        padding: 24px;
+    }
+
+    .tempo span {
+        font-size: 48px;
+    }
+
+    .tempo p {
+        font-size: 18px;
+    }
+}
