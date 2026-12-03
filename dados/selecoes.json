@@ -1,0 +1,39 @@
+
+[
+    {
+        "nome": "Brasil",
+        "confederacao": "CONMEBOL",
+        "bandeira": "https://flagcdn.com/w320/br.png",
+        "descricao": "País-sede da competição.",
+        "status": "Confirmada como sede",
+        "fonte": "https://www.fifa.com/",
+        "fonteBandeira": "https://flagcdn.com/"
+    },
+    {
+        "nome": "Estados Unidos",
+        "confederacao": "CONCACAF",
+        "bandeira": "https://flagcdn.com/w320/us.png",
+        "descricao": "",
+        "status": "Exemplo ilustrativo",
+        "fonte": "https://www.concacaf.com/",
+        "fonteBandeira": "https://flagcdn.com/"
+    },
+    {
+        "nome": "Alemanha",
+        "confederacao": "UEFA",
+        "bandeira": "https://flagcdn.com/w320/de.png",
+        "descricao": "",
+        "status": "Exemplo ilustrativo",
+        "fonte": "https://www.uefa.com/",
+        "fonteBandeira": "https://flagcdn.com/"
+    },
+    {
+        "nome": "Japão",
+        "confederacao": "AFC",
+        "bandeira": "https://flagcdn.com/w320/jp.png",
+        "descricao": "",
+        "status": "Exemplo ilustrativo",
+        "fonte": "https://www.the-afc.com/",
+        "fonteBandeira": "https://flagcdn.com/"
+    }
+]
