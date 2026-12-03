@@ -28,12 +28,21 @@
             <h2>Seleções</h2>
             <p>Conheça as seleções da Copa do Mundo Feminina.</p>
 
+            <div class="filtros" role="group" aria-label="Filtrar por confederação">
+                <button type="button" data-confederacao="Todas" aria-pressed="true">Todas</button>
+                <button type="button" data-confederacao="AFC" aria-pressed="false">AFC</button>
+                <button type="button" data-confederacao="CAF" aria-pressed="false">CAF</button>
+                <button type="button" data-confederacao="CONCACAF" aria-pressed="false">CONCACAF</button>
+                <button type="button" data-confederacao="CONMEBOL" aria-pressed="false">CONMEBOL</button>
+                <button type="button" data-confederacao="OFC" aria-pressed="false">OFC</button>
+                <button type="button" data-confederacao="UEFA" aria-pressed="false">UEFA</button>
+            </div>
+
             <p id="mensagem-selecoes" role="status">
                 Carregando seleções...
             </p>
 
-            <div class="grade-selecoes" id="lista-selecoes">
-            </div>
+            <div class="grade-selecoes" id="lista-selecoes"></div>
 
             <p>Lista ilustrativa, sujeita à confirmação das classificações.</p>
         </section>

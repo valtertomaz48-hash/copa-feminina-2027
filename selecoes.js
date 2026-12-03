@@ -1,8 +1,14 @@
 
 const listaSelecoes = document.getElementById("lista-selecoes");
 const mensagemSelecoes = document.getElementById("mensagem-selecoes");
+const botoesFiltro = document.querySelectorAll("[data-confederacao]");
 
 let selecoes = [];
+let confederacaoAtual = "Todas";
+
+botoesFiltro.forEach(botao => {
+    botao.disabled = true;
+});
 
 function renderizarSelecoes(lista) {
     listaSelecoes.replaceChildren();
@@ -45,9 +51,41 @@ function renderizarSelecoes(lista) {
         listaSelecoes.appendChild(card);
     });
 
-    mensagemSelecoes.textContent =
-        `Mostrando ${lista.length} seleções.`;
+    if (lista.length === 0) {
+        mensagemSelecoes.textContent =
+            "Mostrando 0 seleções. Nenhuma seleção encontrada.";
+    } else if (lista.length === 1) {
+        mensagemSelecoes.textContent = "Mostrando 1 seleção.";
+    } else {
+        mensagemSelecoes.textContent =
+            `Mostrando ${lista.length} seleções.`;
+    }
 }
+
+function filtrarSelecoes(confederacao) {
+    confederacaoAtual = confederacao;
+
+    const listaFiltrada = confederacao === "Todas"
+        ? selecoes
+        : selecoes.filter(selecao =>
+            selecao.confederacao === confederacao
+        );
+
+    renderizarSelecoes(listaFiltrada);
+
+    botoesFiltro.forEach(botao => {
+        const ativo =
+            botao.dataset.confederacao === confederacaoAtual;
+
+        botao.setAttribute("aria-pressed", String(ativo));
+    });
+}
+
+botoesFiltro.forEach(botao => {
+    botao.addEventListener("click", () => {
+        filtrarSelecoes(botao.dataset.confederacao);
+    });
+});
 
 async function carregarSelecoes() {
     try {
@@ -59,7 +97,11 @@ async function carregarSelecoes() {
 
         selecoes = await resposta.json();
 
-        renderizarSelecoes(selecoes);
+        filtrarSelecoes("Todas");
+
+        botoesFiltro.forEach(botao => {
+            botao.disabled = false;
+        });
 
     } catch (erro) {
         mensagemSelecoes.textContent =
