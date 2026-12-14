@@ -1,21 +1,27 @@
 
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Acompanhe a Copa do Mundo Feminina 2027 no Brasil: seleções, cidades-sede e jogos.">
+
     <title>Copa do Mundo Feminina 2027</title>
+
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
+
 <body>
 
     <header>
-        <h1>Copa do Mundo Feminina 2027</h1>
+        <h1>Copa do Feminina 2027</h1>
 
-        <nav>
+        <nav aria-label="Menu principal">
             <ul>
-                <li><a href="index.html">Início</a></li>
+                <li><a href="index.html" aria-current="page">Início</a></li>
                 <li><a href="selecoes.html">Seleções</a></li>
                 <li><a href="sedes.html">Sedes</a></li>
                 <li><a href="jogos.html">Jogos</a></li>
@@ -24,21 +30,49 @@
     </header>
 
     <main>
-        <section>
-            <h2>Bem-vindo à Copa do Mundo Feminina 2027</h2>
-            <p>O Brasil será o país-sede da Copa do Mundo Feminina, que acontecerá de 24 de junho a 25 de julho de 2027.</p>
+
+        <!-- Apresentação principal -->
+        <section class="destaque">
+
+            <div class="destaque-conteudo">
+
+                <p class="subtitulo">BRASIL · PRIMEIRA EDIÇÃO NA AMÉRICA DO SUL</p>
+
+                <h2>Copa do Mundo Feminina 2027</h2>
+
+                <p>
+                    De 24 de junho a 25 de julho de 2027,
+                    com 32 seleções em 8 cidades-sede.
+                </p>
+
+                <div class="botoes-destaque">
+                    <a href="jogos.html" class="botao">
+                        Ver jogos do Brasil
+                    </a>
+
+                    <a href="sedes.html" class="botao botao-secundario">
+                        Conhecer as sedes
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="imagem-destaque">
+                <img
+                    src="img/copa-feminina.jpg"
+                    alt="Jogadoras de futebol em uma partida"
+                >
+            </div>
+
         </section>
 
-        <section>
-            <h2>Sobre a competição</h2>
-            <p>Acompanhe as seleções, as cidades-sede e os jogos do torneio.</p>
-        </section>
+        <!-- Contagem regressiva -->
+        <section class="secao-contagem">
 
-        <section>
-            <h2>Contagem regressiva</h2>
-            <p>Prepare-se para a Copa do Mundo Feminina 2027!</p>
+            <h2>Faltam para a abertura no Maracanã</h2>
 
             <div class="contagem-regressiva" id="contagem">
+
                 <div class="tempo">
                     <span id="dias">00</span>
                     <p>Dias</p>
@@ -53,15 +87,89 @@
                     <span id="minutos">00</span>
                     <p>Minutos</p>
                 </div>
+
             </div>
 
-            <p id="mensagem-copa" role="status"></p>
+            <p id="mensagem-copa" role="status" aria-live="polite"></p>
+
         </section>
+
+        <!-- Ingressos -->
+        <section class="ingressos">
+
+            <div>
+                <h2>Ingressos</h2>
+
+                <p>
+                    A primeira fase de vendas começou em 1º de dezembro de 2026, com pacotes a partir de R$ 30 por partida. Em 14 de dezembro, começou a pré-venda exclusiva para clientes Visa. Consulte as próximas fases nos canais oficiais da FIFA.
+                </p>
+            </div>
+
+            <a
+                href="https://www.fifa.com/tickets"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="botao"
+            >
+                Comprar no site da FIFA
+            </a>
+
+        </section>
+
+        <!-- Explorar o site -->
+        <section class="explorar">
+
+            <h2>Explore a Copa</h2>
+
+            <div class="cards-explorar">
+
+                <article class="card-explorar">
+                    <h3>32 seleções</h3>
+
+                    <p>
+                        Conheça as seleções classificadas
+                        por confederação.
+                    </p>
+
+                    <a href="selecoes.html">Ver seleções</a>
+                </article>
+
+                <article class="card-explorar">
+                    <h3>8 cidades-sede</h3>
+
+                    <p>
+                        Descubra os estádios que recebem
+                        os jogos da competição.
+                    </p>
+
+                    <a href="sedes.html">Ver sedes</a>
+                </article>
+
+                <article class="card-explorar">
+                    <h3>Jogos do Brasil</h3>
+
+                    <p>
+                        Confira as partidas e registre
+                        seus palpites.
+                    </p>
+
+                    <a href="jogos.html">Ver jogos</a>
+                </article>
+
+            </div>
+
+        </section>
+
     </main>
 
     <footer>
-        <p>Copa do Mundo Feminina 2027</p>
-        <p>Projeto acadêmico de Desenvolvimento Web.</p>
+        <p>
+            Projeto escolar de Desenvolvimento Web.
+        </p>
+
+        <p>
+            Fontes dos dados: FIFA e fontes oficiais da competição.
+        </p>
     </footer>
 
 </body>

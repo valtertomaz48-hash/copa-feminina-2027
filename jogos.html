@@ -17,7 +17,7 @@
                 <li><a href="index.html">Início</a></li>
                 <li><a href="selecoes.html">Seleções</a></li>
                 <li><a href="sedes.html">Sedes</a></li>
-                <li><a href="jogos.html">Jogos</a></li>
+                <li><a href="jogos.html" aria-current="page">Jogos</a></li>
             </ul>
         </nav>
     </header>
@@ -70,15 +70,25 @@
             <h2>Palpites</h2>
             <p>Registre seus palpites para os três jogos do Brasil.</p>
 
-            <form id="form-palpites" method="post">
+            <form id="form-palpites">
 
                 <label for="nome">Nome *</label>
-                <input type="text" id="nome" name="nome"
-                       placeholder="Digite seu nome" required>
+                <input
+                    type="text"
+                    id="nome"
+                    name="nome"
+                    placeholder="Digite seu nome"
+                    required
+                >
 
                 <label for="email">E-mail *</label>
-                <input type="email" id="email" name="email"
-                       placeholder="Digite seu e-mail" required>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Digite seu e-mail"
+                    required
+                >
 
                 <fieldset>
                     <legend>Jogo 1 - Brasil x A definir</legend>
@@ -86,14 +96,24 @@
                     <div class="placar">
                         <div>
                             <label for="brasil1">Gols do Brasil</label>
-                            <input type="number" id="brasil1"
-                                   name="brasil1" min="0" required>
+                            <input
+                                type="number"
+                                id="brasil1"
+                                name="brasil1"
+                                min="0"
+                                required
+                            >
                         </div>
 
                         <div>
                             <label for="adversaria1">Gols da adversária</label>
-                            <input type="number" id="adversaria1"
-                                   name="adversaria1" min="0" required>
+                            <input
+                                type="number"
+                                id="adversaria1"
+                                name="adversaria1"
+                                min="0"
+                                required
+                            >
                         </div>
                     </div>
                 </fieldset>
@@ -104,14 +124,24 @@
                     <div class="placar">
                         <div>
                             <label for="brasil2">Gols do Brasil</label>
-                            <input type="number" id="brasil2"
-                                   name="brasil2" min="0" required>
+                            <input
+                                type="number"
+                                id="brasil2"
+                                name="brasil2"
+                                min="0"
+                                required
+                            >
                         </div>
 
                         <div>
                             <label for="adversaria2">Gols da adversária</label>
-                            <input type="number" id="adversaria2"
-                                   name="adversaria2" min="0" required>
+                            <input
+                                type="number"
+                                id="adversaria2"
+                                name="adversaria2"
+                                min="0"
+                                required
+                            >
                         </div>
                     </div>
                 </fieldset>
@@ -122,19 +152,31 @@
                     <div class="placar">
                         <div>
                             <label for="brasil3">Gols do Brasil</label>
-                            <input type="number" id="brasil3"
-                                   name="brasil3" min="0" required>
+                            <input
+                                type="number"
+                                id="brasil3"
+                                name="brasil3"
+                                min="0"
+                                required
+                            >
                         </div>
 
                         <div>
                             <label for="adversaria3">Gols da adversária</label>
-                            <input type="number" id="adversaria3"
-                                   name="adversaria3" min="0" required>
+                            <input
+                                type="number"
+                                id="adversaria3"
+                                name="adversaria3"
+                                min="0"
+                                required
+                            >
                         </div>
                     </div>
                 </fieldset>
 
                 <button type="submit">Enviar palpite</button>
+
+                <p id="mensagem-palpites" aria-live="polite"></p>
 
             </form>
         </section>
@@ -144,6 +186,20 @@
         <p>Copa do Mundo Feminina 2027</p>
         <p>Projeto acadêmico de Desenvolvimento Web.</p>
     </footer>
+
+    <script>
+        const formulario = document.getElementById("form-palpites");
+        const mensagemPalpites = document.getElementById("mensagem-palpites");
+
+        formulario.addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            mensagemPalpites.textContent =
+                "Palpites registrados com sucesso!";
+
+            formulario.reset();
+        });
+    </script>
 
 </body>
 </html>
