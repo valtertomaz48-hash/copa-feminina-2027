@@ -1,4 +1,3 @@
-
 # ⚽ Copa do Mundo Feminina 2027
 
 Projeto acadêmico de Desenvolvimento Web sobre a Copa do Mundo Feminina de 2027, realizada no Brasil.
@@ -19,6 +18,8 @@ O site tem como objetivo apresentar informações sobre a competição, as sele�
 - Layout responsivo.
 - Navegação pelo teclado.
 
+**Observação:** o formulário de palpites é demonstrativo. Os dados não são armazenados.
+
 ## 💻 Tecnologias utilizadas
 
 - HTML5
@@ -34,6 +35,8 @@ O site tem como objetivo apresentar informações sobre a competição, as sele�
     copa-feminina-2027/
     ├── dados/
     │   └── selecoes.json
+    ├── img/
+    │   └── copa-feminina.jpg
     ├── index.html
     ├── selecoes.html
     ├── sedes.html
@@ -45,18 +48,17 @@ O site tem como objetivo apresentar informações sobre a competição, as sele�
 
 ## ♿ Acessibilidade
 
-Durante a auditoria da T10, as quatro páginas
-atingiram 100 pontos no Lighthouse.
+Durante a auditoria, as quatro páginas atingiram 100 pontos no Lighthouse.
 
-O projeto utiliza HTML semântico, textos
-alternativos nas imagens, labels nos formulários
-e indicadores de foco para navegação pelo teclado.
+O projeto utiliza HTML semântico, textos alternativos nas imagens, labels nos formulários e indicadores de foco para navegação pelo teclado.
 
-## 🌐 Acesse o site
+## 🌐 Repositório do projeto
 
-Endereço previsto para publicação:
+O código-fonte está disponível no GitHub:
 
-https://valtertomaz48-hash.github.io/copa-feminina-2027/
+https://github.com/valtertomaz48-hash/copa-feminina-2027
+
+O site ainda não foi publicado no GitHub Pages.
 
 ## 📚 Referências
 
@@ -67,24 +69,18 @@ https://valtertomaz48-hash.github.io/copa-feminina-2027/
 - AFC: https://www.the-afc.com/
 - Bandeiras: https://flagcdn.com/
 
-Os dados ilustrativos das seleções e partidas
-estão sujeitos a atualizações.
+Os dados ilustrativos das seleções e partidas estão sujeitos a atualizações.
 
 ## 📌 Organização do desenvolvimento
 
-O projeto foi organizado utilizando GitHub Issues,
-GitHub Projects, branches, commits e pull requests.
+O projeto foi organizado utilizando GitHub Issues, GitHub Projects, branches, commits e pull requests.
 
 ## 🤖 Utilização de inteligência artificial
 
-A inteligência artificial foi utilizada como
-auxílio no desenvolvimento, na explicação de
-conceitos, na implementação de funcionalidades
-e na organização do projeto.
+A inteligência artificial foi utilizada como auxílio no desenvolvimento, na explicação de conceitos, na implementação de funcionalidades e na organização do projeto.
 
 ## 🎓 Finalidade
 
-Projeto desenvolvido para fins acadêmicos na
-disciplina de Desenvolvimento Web.
+Projeto desenvolvido para fins acadêmicos na disciplina de Desenvolvimento Web.
 
 Este site não possui vínculo oficial com a FIFA.

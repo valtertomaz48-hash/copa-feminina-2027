@@ -1,22 +1,28 @@
 
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Conheça as seleções da Copa do Mundo Feminina 2027 e filtre os países por confederação.">
+
     <title>Seleções - Copa do Mundo Feminina 2027</title>
+
     <link rel="stylesheet" href="style.css">
     <script src="selecoes.js" defer></script>
 </head>
+
 <body>
 
     <header>
         <h1>Copa do Mundo Feminina 2027</h1>
 
-        <nav>
+        <nav aria-label="Menu principal">
             <ul>
                 <li><a href="index.html">Início</a></li>
-                <li><a href="selecoes.html">Seleções</a></li>
+                <li><a href="selecoes.html" aria-current="page">Seleções</a></li>
                 <li><a href="sedes.html">Sedes</a></li>
                 <li><a href="jogos.html">Jogos</a></li>
             </ul>
@@ -26,25 +32,59 @@
     <main>
         <section>
             <h2>Seleções</h2>
-            <p>Conheça as seleções da Copa do Mundo Feminina.</p>
 
-            <div class="filtros" role="group" aria-label="Filtrar por confederação">
-                <button type="button" data-confederacao="Todas" aria-pressed="true">Todas</button>
-                <button type="button" data-confederacao="AFC" aria-pressed="false">AFC</button>
-                <button type="button" data-confederacao="CAF" aria-pressed="false">CAF</button>
-                <button type="button" data-confederacao="CONCACAF" aria-pressed="false">CONCACAF</button>
-                <button type="button" data-confederacao="CONMEBOL" aria-pressed="false">CONMEBOL</button>
-                <button type="button" data-confederacao="OFC" aria-pressed="false">OFC</button>
-                <button type="button" data-confederacao="UEFA" aria-pressed="false">UEFA</button>
+            <p>
+                Conheça as seleções da Copa do Mundo Feminina 2027.
+            </p>
+
+            <div class="filtros"
+                role="group"
+                aria-label="Filtrar seleções por confederação">
+
+                <button type="button" data-confederacao="Todas" aria-pressed="true">
+                    Todas
+                </button>
+
+                <button type="button" data-confederacao="AFC" aria-pressed="false">
+                    AFC
+                </button>
+
+                <button type="button" data-confederacao="CAF" aria-pressed="false">
+                    CAF
+                </button>
+
+                <button type="button" data-confederacao="CONCACAF" aria-pressed="false">
+                    CONCACAF
+                </button>
+
+                <button type="button" data-confederacao="CONMEBOL" aria-pressed="false">
+                    CONMEBOL
+                </button>
+
+                <button type="button" data-confederacao="OFC" aria-pressed="false">
+                    OFC
+                </button>
+
+                <button type="button" data-confederacao="UEFA" aria-pressed="false">
+                    UEFA
+                </button>
+
             </div>
 
-            <p id="mensagem-selecoes" role="status">
+            <p id="mensagem-selecoes" role="status" aria-live="polite">
                 Carregando seleções...
             </p>
 
-            <div class="grade-selecoes" id="lista-selecoes"></div>
+            <div
+                class="grade-selecoes"
+                id="lista-selecoes"
+                aria-live="polite">
+            </div>
 
-            <p>Lista ilustrativa, sujeita à confirmação das classificações.</p>
+            <p>
+                Lista ilustrativa, sujeita à confirmação das classificações.
+            </p>
+
         </section>
     </main>
 

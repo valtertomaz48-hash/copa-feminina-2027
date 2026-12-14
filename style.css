@@ -393,3 +393,252 @@ footer p {
     font-weight: bold;
     margin-top: 16px;
 }
+
+
+/* ========================================
+   NOVA PÁGINA INICIAL
+======================================== */
+
+/* Destaque principal */
+
+.destaque {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+    align-items: center;
+    background: linear-gradient(135deg, #065c36, #07834d);
+    color: var(--branco);
+    padding: 35px;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.destaque h2 {
+    color: var(--branco);
+    font-size: 32px;
+    line-height: 1.2;
+}
+
+.destaque p {
+    font-size: 17px;
+}
+
+.destaque .subtitulo {
+    color: var(--amarelo);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.destaque-conteudo {
+    min-width: 0;
+}
+
+.imagem-destaque {
+    width: 100%;
+    height: 280px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.imagem-destaque img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.imagem-destaque img:hover {
+    transform: scale(1.05);
+}
+
+/* Botões do destaque */
+
+.botoes-destaque {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.botao {
+    display: inline-block;
+    padding: 12px 20px;
+    background-color: var(--amarelo);
+    color: #222222;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: 0.3s ease;
+    text-align: center;
+}
+
+.botao:hover {
+    background-color: #e6b800;
+    transform: translateY(-3px);
+}
+
+.botao-secundario {
+    background-color: transparent;
+    color: var(--branco);
+    border: 2px solid var(--branco);
+}
+
+.botao-secundario:hover {
+    background-color: var(--branco);
+    color: var(--verde);
+}
+
+/* Contagem regressiva */
+
+.secao-contagem {
+    text-align: center;
+}
+
+.secao-contagem h2 {
+    margin-bottom: 20px;
+}
+
+/* Ingressos */
+
+.ingressos {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    background-color: #fff8dc;
+    border-left: 6px solid var(--amarelo);
+}
+
+.ingressos h2 {
+    color: var(--verde);
+}
+
+.ingressos p {
+    margin-bottom: 0;
+}
+
+/* Cards de exploração */
+
+.explorar h2 {
+    margin-bottom: 25px;
+}
+
+.cards-explorar {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.card-explorar {
+    background-color: var(--fundo);
+    border: 1px solid #dddddd;
+    border-top: 4px solid var(--verde);
+    border-radius: 10px;
+    padding: 22px;
+    margin: 0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-explorar:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.10);
+}
+
+.card-explorar h3 {
+    color: var(--verde);
+    margin-top: 0;
+}
+
+.card-explorar a {
+    color: var(--verde);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.card-explorar a:hover {
+    color: #07834d;
+    text-decoration: underline;
+}
+
+/* Acessibilidade */
+
+.botao:focus-visible,
+.card-explorar a:focus-visible {
+    outline: 3px solid var(--verde);
+    outline-offset: 4px;
+}
+
+/* Tablets */
+
+@media (min-width: 768px) {
+
+    .destaque {
+        grid-template-columns: 1.1fr 0.9fr;
+        padding: 45px;
+    }
+
+    .destaque h2 {
+        font-size: 38px;
+    }
+
+    .imagem-destaque {
+        height: 320px;
+    }
+
+    .ingressos {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .cards-explorar {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Computadores */
+
+@media (min-width: 1024px) {
+
+    .destaque {
+        padding: 55px;
+    }
+
+    .destaque h2 {
+        font-size: 44px;
+    }
+
+    .imagem-destaque {
+        height: 360px;
+    }
+
+    .cards-explorar {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+/* Celulares pequenos */
+
+@media (max-width: 480px) {
+
+    .destaque {
+        padding: 22px;
+    }
+
+    .destaque h2 {
+        font-size: 27px;
+    }
+
+    .botoes-destaque {
+        flex-direction: column;
+    }
+
+    .botoes-destaque .botao {
+        width: 100%;
+    }
+
+    .imagem-destaque {
+        height: 210px;
+    }
+}
